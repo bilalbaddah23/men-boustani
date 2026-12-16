@@ -1,0 +1,43 @@
+{
+  "brand": "Men Boustani",
+  "products": [
+    {
+      "title": "Strawberry Jam (Jar) \u2013 Men Boustani",
+      "url": "https://madebynaturelb.com/shop/strawberry-jam-jar-men-boustani/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2383030670.jpg",
+      "price": "10.00",
+      "file": "strawberry-jam-jar-men-boustani.jpg"
+    },
+    {
+      "title": "Wild Cucumber Pickles (Jar) \u2013 Men Boustani",
+      "url": "https://madebynaturelb.com/shop/wild-cucumber-pickles-jar-men-boustani/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2281318530.jpg",
+      "price": "4.50",
+      "file": "wild-cucumber-pickles-jar-men-boustani.jpg"
+    },
+    {
+      "title": "Water Rose (Bottle) \u2013 Men Boustani",
+      "url": "https://madebynaturelb.com/shop/water-rose-bottle-men-boustani/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2383047562.jpg",
+      "price": "10.00",
+      "file": "water-rose-bottle-men-boustani.jpg"
+    },
+    {
+      "title": "Walnuts (Box) \u2013 Men Boustani",
+      "url": "https://madebynaturelb.com/shop/walnuts-box-men-boustani/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2281279710.jpg",
+      "price": "4.00",
+      "file": "walnuts-box-men-boustani.jpg"
+    },
+    {
+      "title": "Vinegar Grape (Bottle) \u2013 Men Boustani",
+      "url": "https://madebynaturelb.com/shop/vinegar-grape-bottle-men-boustani/",
+      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2281318565.jpg",
+      "price": "4.00",
+      "file": "vinegar-grape-bottle-men-boustani.jpg"
+    }
+  ],
+  "currency": "USD",
+  "checked": "2026-12-16",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=men-boustani"
+}
