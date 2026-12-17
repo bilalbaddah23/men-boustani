@@ -1,43 +1,105 @@
 {
   "brand": "Men Boustani",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=men-boustani",
+  "category": "Lebanese pantry",
+  "tagline": "A shelf of contrasts",
+  "intro": "From strawberry jam and rose water to pickled wild cucumbers, find something for each side of the table.",
+  "about": "Men Boustani offers jams, pickles, flower water, nuts and vinegars, made in Lebanon. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/strawberry-jam-jar-men-boustani.jpg",
+  "story": "/images/wild-cucumber-pickles-jar-men-boustani.jpg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Strawberry Jam (Jar) \u2013 Men Boustani",
-      "url": "https://madebynaturelb.com/shop/strawberry-jam-jar-men-boustani/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2383030670.jpg",
-      "price": "10.00",
-      "file": "strawberry-jam-jar-men-boustani.jpg"
+      "id": "strawberry-jam-jar",
+      "name": "Strawberry Jam (Jar)",
+      "collection": "Jams",
+      "audience": "Discover",
+      "family": "",
+      "description": "Strawberry Jam (Jar), from Men Boustani. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 10.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/strawberry-jam-jar-men-boustani.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/strawberry-jam-jar-men-boustani/"
     },
     {
-      "title": "Wild Cucumber Pickles (Jar) \u2013 Men Boustani",
-      "url": "https://madebynaturelb.com/shop/wild-cucumber-pickles-jar-men-boustani/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2281318530.jpg",
-      "price": "4.50",
-      "file": "wild-cucumber-pickles-jar-men-boustani.jpg"
+      "id": "wild-cucumber-pickles-jar",
+      "name": "Wild Cucumber Pickles (Jar)",
+      "collection": "Pickles",
+      "audience": "Discover",
+      "family": "",
+      "description": "Wild Cucumber Pickles (Jar), from Men Boustani. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 4.5,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/wild-cucumber-pickles-jar-men-boustani.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/wild-cucumber-pickles-jar-men-boustani/"
     },
     {
-      "title": "Water Rose (Bottle) \u2013 Men Boustani",
-      "url": "https://madebynaturelb.com/shop/water-rose-bottle-men-boustani/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2383047562.jpg",
-      "price": "10.00",
-      "file": "water-rose-bottle-men-boustani.jpg"
+      "id": "water-rose-bottle",
+      "name": "Water Rose (Bottle)",
+      "collection": "Flower water",
+      "audience": "Discover",
+      "family": "",
+      "description": "Water Rose (Bottle), from Men Boustani. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 10.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/water-rose-bottle-men-boustani.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/water-rose-bottle-men-boustani/"
     },
     {
-      "title": "Walnuts (Box) \u2013 Men Boustani",
-      "url": "https://madebynaturelb.com/shop/walnuts-box-men-boustani/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2281279710.jpg",
-      "price": "4.00",
-      "file": "walnuts-box-men-boustani.jpg"
+      "id": "walnuts-box",
+      "name": "Walnuts (Box)",
+      "collection": "Nuts",
+      "audience": "Discover",
+      "family": "",
+      "description": "Walnuts (Box), from Men Boustani. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 4.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/walnuts-box-men-boustani.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/walnuts-box-men-boustani/"
     },
     {
-      "title": "Vinegar Grape (Bottle) \u2013 Men Boustani",
-      "url": "https://madebynaturelb.com/shop/vinegar-grape-bottle-men-boustani/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2281318565.jpg",
-      "price": "4.00",
-      "file": "vinegar-grape-bottle-men-boustani.jpg"
+      "id": "vinegar-grape-bottle",
+      "name": "Vinegar Grape (Bottle)",
+      "collection": "Vinegars",
+      "audience": "Discover",
+      "family": "",
+      "description": "Vinegar Grape (Bottle), from Men Boustani. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 4.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/vinegar-grape-bottle-men-boustani.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/vinegar-grape-bottle-men-boustani/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-16",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=men-boustani"
+  "services": [],
+  "branches": []
 }
